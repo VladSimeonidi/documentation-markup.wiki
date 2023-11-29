@@ -8,6 +8,8 @@
 
 ## Heading 2
 
+![](Test-Logo.svg)
+
 ### Heading 3
 
 Welcome to the documentation-markup wiki!
