@@ -1,4 +1,4 @@
-# Heading 1
+# Table
 
 | Information type | Description | 
  --- | ---
@@ -6,10 +6,10 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+## Image
 
 ![Image](https://github.com/VladSimeonidi/documentation-markup/blob/main/Test-Logo.svg)
 
-### Heading 3
+### E-mail link
 
-Welcome to the documentation-markup wiki!
+[Contact us by mail](mailto:vl101994sim@gmail.com)
