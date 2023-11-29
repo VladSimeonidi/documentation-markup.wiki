@@ -8,7 +8,7 @@
 
 ## Heading 2
 
-![](Test-Logo.svg)
+![Image](https://github.com/VladSimeonidi/documentation-markup/blob/main/Test-Logo.svg)
 
 ### Heading 3
 
