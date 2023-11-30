@@ -2,6 +2,7 @@
 1. [Table](#Table)
 2. [Image](#Image)
 3. [Email Link](#e-mail-link)
+4. [YouTube Link](#link-to-youtube-video)
 
 # Table
 
@@ -13,7 +14,9 @@
 
 ## Image
 
-![Image](https://github.com/VladSimeonidi/documentation-markup/blob/main/Test-Logo.svg)
+<p align="center">
+  <img width="50%" src="https://github.com/VladSimeonidi/documentation-markup/blob/main/Test-Logo.svg">
+</p>
 
 ### E-mail link
 
@@ -21,8 +24,8 @@
 
 
 # Link to YouTube Video
-<div align="left">
+<div align="center">
   <a href="http://www.youtube.com/watch?v=cjFQgwZKePc" target="_blank">
-   <img src="http://img.youtube.com/vi/cjFQgwZKePc/0.jpg" alt="Watch the video" width="500" height="400" border="10" />
+   <img src="http://img.youtube.com/vi/cjFQgwZKePc/0.jpg" alt="Watch the video" width="50%" border="10" />
   </a>
 </div>
