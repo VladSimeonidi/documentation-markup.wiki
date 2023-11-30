@@ -24,8 +24,9 @@
 
 
 # Link to YouTube Video
-<div align="center">
+
+<p align="center">
   <a href="http://www.youtube.com/watch?v=cjFQgwZKePc" target="_blank">
    <img src="http://img.youtube.com/vi/cjFQgwZKePc/0.jpg" alt="Watch the video" width="50%" border="10" />
   </a>
-</div>
+</p>
