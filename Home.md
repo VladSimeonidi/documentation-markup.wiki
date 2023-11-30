@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Table](#Table)
 2. [Image](#Image)
-3. [Email Link](#E-mail-link)
+3. [Email Link](#e-mail-link)
 
 # Table
 
