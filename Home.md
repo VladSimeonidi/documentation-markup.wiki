@@ -18,3 +18,11 @@
 ### E-mail link
 
 [Contact us by mail](mailto:vl101994sim@gmail.com)
+
+
+# Link to YouTube Video
+<div align="left">
+  <a href="http://www.youtube.com/watch?v=cjFQgwZKePc" target="_blank">
+   <img src="http://img.youtube.com/vi/cjFQgwZKePc/0.jpg" alt="Watch the video" width="500" height="400" border="10" />
+  </a>
+</div>
